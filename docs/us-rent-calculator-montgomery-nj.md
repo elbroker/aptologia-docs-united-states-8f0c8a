@@ -1,0 +1,13 @@
+# Montgomery, NJ Rent Calculator: How Much Can I Afford?
+
+> The typical rent in Montgomery, NJ is $2,188. To keep it at 30% of income, you need about $87,520 a year; the median household makes $226,771.
+
+## What the data shows
+
+1. What rent can I afford on $60,000 in Montgomery? $1,500 a month at 30% of income, below the typical rent.
+2. The typical rent in Montgomery, NJ is $2,188. To keep it at 30% of income, you need about $87,520 a year; the median household makes $226,771.
+3. What salary do you need to rent in Montgomery? About $87,520 a year for the typical rent of $2,188.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent-calculator/montgomery-nj](https://www.aptologia.com/us/rent-calculator/montgomery-nj)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
